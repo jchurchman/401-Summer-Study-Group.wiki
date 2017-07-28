@@ -28,9 +28,9 @@
 
   #### Job Hunting ####
   
-  * [Recruiters](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Recruiters)
-
   * [Salary negotiation (YT: 24:34)](https://www.youtube.com/watch?v=asq3pI9bJFY)
+
+  * [Recruiters](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Recruiters)
 
 ***
 

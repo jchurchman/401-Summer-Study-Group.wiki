@@ -9,3 +9,5 @@ Review of labs
 Idiosyncrasies of VS Code
 
 equal vs. deepEqual
+
+the arr.reduce() function

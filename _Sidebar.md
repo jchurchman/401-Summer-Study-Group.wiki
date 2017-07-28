@@ -32,3 +32,5 @@ Meetings
 [September 13, 2017](https://github.com/jchurchman/401-Summer-Study-Group/wiki/09-13-17)
 
 [September 21, 2017](https://github.com/jchurchman/401-Summer-Study-Group/wiki/09-21-17)
+
+[September 27, 2017](https://github.com/jchurchman/401-Summer-Study-Group/wiki/09-27-17)

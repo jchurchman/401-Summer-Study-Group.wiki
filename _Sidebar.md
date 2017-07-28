@@ -30,9 +30,13 @@
 
   * [json linter](https://jsonlint.com/)
 
+  * [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
   * [stack overflow](https://stackoverflow.com/)
 
   * [best websites a programmer should visit (srsly, check this out)](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
+
+  * [o'reilly - the best tech books ever](https://ssearch.oreilly.com/?q=javascript)
 
   #### Job Hunting ####
   
@@ -52,6 +56,8 @@
 
   * [Free Code Camp](https://medium.freecodecamp.org/)
 
+  * [slashdot](https://slashdot.org/)
+
   #### Humor and misc. ####
 
   * [xkcd](https://xkcd.com/)
@@ -59,6 +65,10 @@
   * [thinkgeek](https://www.thinkgeek.com/)
 
   * [wired](https://www.wired.com/)
+
+  * [nobodyhere.nl](http://nobodyhere.nl/)
+
+  * [scp foundation](http://www.scp-wiki.net/scp-002)
 
 ***
 

@@ -1,6 +1,6 @@
 * Lightning talks
 
-** tied into concept review
+    tied into concept review
 
 * Code review
 
@@ -9,3 +9,5 @@
 * Refactor practice
 
 * Meetup reviews
+
+

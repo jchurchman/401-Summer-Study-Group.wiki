@@ -1,6 +1,4 @@
-* Lightning talks
-
-    tied into concept review
+* Lightning talks - tied into concept review
 
 * Code review
 

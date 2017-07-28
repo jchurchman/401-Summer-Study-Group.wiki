@@ -26,7 +26,7 @@
 
   * [mongodb docs](https://docs.mongodb.com/manual/)
 
-  ### Job Hunting ###
+  #### Job Hunting ####
   
   * [Recruiters](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Recruiters)
 

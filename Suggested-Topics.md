@@ -1,11 +1,11 @@
-- Lightning talks
+* Lightning talks
 
- -- tied into concept review
+** tied into concept review
 
-- Code review
+* Code review
 
-- Code Wars
+* Code Wars
 
-- Refactor practice
+* Refactor practice
 
-- Meetup reviews
+* Meetup reviews

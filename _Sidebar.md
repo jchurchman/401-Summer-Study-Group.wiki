@@ -42,13 +42,17 @@
 
   #### Portland meetups ####
 
-  * [meetup - code oregon](https://www.meetup.com/CodeOregon/)
+  * [chick tech](https://www.meetup.com/ChickTech-Portland/)
+  
+  * [code oregon](https://www.meetup.com/CodeOregon/)
 
-  * [meetup - pdx node](https://www.meetup.com/pdxnode/)
+  * [javascript admirers](https://www.meetup.com/Portland-JavaScript-Admirers/)
 
-  * [meetup - metal toad mentorship saturdays (these are awesome!)](https://www.meetup.com/Mentorship-Saturdays/)
+  * [metal toad mentorship saturdays (these are awesome!)](https://www.meetup.com/Mentorship-Saturdays/)
 
-  * [meetup - women who code](https://www.meetup.com/Women-Who-Code-Portland/)
+  * [pdx node](https://www.meetup.com/pdxnode/)
+
+  * [women who code](https://www.meetup.com/Women-Who-Code-Portland/)
 
   #### Job Hunting ####
   

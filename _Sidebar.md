@@ -1,6 +1,6 @@
-### [Home](https://github.com/jchurchman/401-Summer-Study-Group/wiki) ###
+## [Home](https://github.com/jchurchman/401-Summer-Study-Group/wiki) ##
 
-### Resources ###
+## Resources ##
 
   #### Links ####
 
@@ -30,6 +30,8 @@
 
   * [json linter](https://jsonlint.com/)
 
+  * [jsfiddle](https://jsfiddle.net/)
+
   * [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
   * [stack overflow](https://stackoverflow.com/)
@@ -38,6 +40,16 @@
 
   * [o'reilly - the best tech books ever](https://ssearch.oreilly.com/?q=javascript)
 
+  #### Portland meetups ####
+
+  * [meetup - code oregon](https://www.meetup.com/CodeOregon/)
+
+  * [meetup - pdx node](https://www.meetup.com/pdxnode/)
+
+  * [meetup - metal toad mentorship saturdays (these are awesome!)](https://www.meetup.com/Mentorship-Saturdays/)
+
+  * [meetup - women who code](https://www.meetup.com/Women-Who-Code-Portland/)
+
   #### Job Hunting ####
   
   * [Salary negotiation (YT: 24:34)](https://www.youtube.com/watch?v=asq3pI9bJFY)
@@ -45,6 +57,8 @@
   * [Recruiters](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Recruiters)
 
   #### Tech job sites ####
+
+  * [portland tech jobs - start here](http://portlandtech.org/)
   
   * [dice](http://www.dice.com/)
 

@@ -32,7 +32,7 @@
 
   * [stack overflow](https://stackoverflow.com/)
 
-  * [best websites a programmer should visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
+  * [best websites a programmer should visit (srsly, check this out)](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
 
   #### Job Hunting ####
   

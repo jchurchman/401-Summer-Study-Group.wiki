@@ -10,6 +10,10 @@
 
   * [Vocabulary](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Vocabulary)
 
+  ### Job Hunting ###
+  
+  * [Recruiters](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Recruiters)
+
 ***
 
 ### [Suggest discussion topics here](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Suggested-topics) ###

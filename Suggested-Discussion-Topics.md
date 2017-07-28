@@ -7,3 +7,5 @@ Callbacks
 Review of labs
 
 Idiosyncrasies of VS Code
+
+equal vs. deepEqual

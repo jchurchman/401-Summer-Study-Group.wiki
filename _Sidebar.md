@@ -16,7 +16,9 @@
 
   * [node modules](https://npmjs.com)
 
-  * [github docs](https://git-scm.com/documentation)
+  * [git docs](https://git-scm.com/documentation)
+
+  * [github docs](https://help.github.com/)
 
   * [express docs](https://expressjs.com/en/4x/api.html)
 
@@ -26,11 +28,37 @@
 
   * [mongodb docs](https://docs.mongodb.com/manual/)
 
+  * [json linter](https://jsonlint.com/)
+
+  * [stack overflow](https://stackoverflow.com/)
+
+  * [best websites a programmer should visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
+
   #### Job Hunting ####
   
   * [Salary negotiation (YT: 24:34)](https://www.youtube.com/watch?v=asq3pI9bJFY)
 
   * [Recruiters](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Recruiters)
+
+  #### Tech job sites ####
+  
+  * [dice](http://www.dice.com/)
+
+  * [cybercoders](https://www.cybercoders.com/)
+
+  * [indeed](https://www.indeed.com/)
+
+  #### News ####
+
+  * [Free Code Camp](https://medium.freecodecamp.org/)
+
+  #### Humor and misc. ####
+
+  * [xkcd](https://xkcd.com/)
+
+  * [thinkgeek](https://www.thinkgeek.com/)
+
+  * [wired](https://www.wired.com/)
 
 ***
 

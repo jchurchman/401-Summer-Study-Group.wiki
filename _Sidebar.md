@@ -90,7 +90,7 @@
 
 ***
 
-### [Suggest discussion topics here](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Suggested-topics) ###
+### [Suggest discussion topics here](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Suggested-Discussion-Topics) ###
 
 ***
 

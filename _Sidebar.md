@@ -1,4 +1,4 @@
-[Home](https://github.com/jchurchman/401-Summer-Study-Group/wiki)
+## [Home](https://github.com/jchurchman/401-Summer-Study-Group/wiki) ##
 
 ***
 ## Resources ##

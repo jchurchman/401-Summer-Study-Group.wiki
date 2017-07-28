@@ -3,7 +3,8 @@
 ***
 Resources
 
-[Links](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Links)
+Links
+[](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Links)
 
 [Vocabulary](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Vocabulary)
 

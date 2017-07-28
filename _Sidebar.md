@@ -14,6 +14,8 @@
 
   * [nodejs docs](https://nodejs.org/dist/latest-v8.x/docs/api/)
 
+  * [node modules](https://npmjs.com)
+
   * [github docs](https://git-scm.com/documentation)
 
   * [express docs](https://expressjs.com/en/4x/api.html)

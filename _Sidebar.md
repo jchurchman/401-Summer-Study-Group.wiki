@@ -10,6 +10,16 @@
 
   * [Vocabulary](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Vocabulary)
 
+  #### Reference ####
+
+  * [nodejs docs](https://nodejs.org/dist/latest-v8.x/docs/api/)
+
+  * [github book](https://git-scm.com/documentation)
+
+  * [express docs](https://expressjs.com/en/4x/api.html)
+
+  * [mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+
   ### Job Hunting ###
   
   * [Recruiters](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Recruiters)

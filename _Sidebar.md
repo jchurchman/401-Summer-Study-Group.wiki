@@ -4,11 +4,11 @@
 
 #### Links ####
 
-[Four Semesters of CS in 6 Hours](https://btholt.github.io/four-semesters-of-cs/)
+- [Four Semesters of CS in 6 Hours](https://btholt.github.io/four-semesters-of-cs/)
 
 #### Vocabulary ####
 
-[Vocabulary](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Vocabulary)
+- [Vocabulary](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Vocabulary)
 
 ***
 
@@ -18,9 +18,9 @@
 
 ### Meetings ###
 
-[July 27, 2017](https://github.com/jchurchman/401-Summer-Study-Group/wiki/07-27-17)
+- [July 27, 2017](https://github.com/jchurchman/401-Summer-Study-Group/wiki/07-27-17)
 
-[August 2, 2017](https://github.com/jchurchman/401-Summer-Study-Group/wiki/08-02-17)
+- [August 2, 2017](https://github.com/jchurchman/401-Summer-Study-Group/wiki/08-02-17)
 
 [August 10, 2017](https://github.com/jchurchman/401-Summer-Study-Group/wiki/08-10-17)
 

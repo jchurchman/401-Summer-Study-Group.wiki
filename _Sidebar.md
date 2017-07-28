@@ -2,7 +2,7 @@
 
 ***
 
-[Suggested Topics]()
+[Suggested Topics](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Suggested-topics)
 
 ***
 

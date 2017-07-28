@@ -1,11 +1,12 @@
 [Home](https://github.com/jchurchman/401-Summer-Study-Group/wiki)
 
 ***
-**Resources**
 
-*Links*
+###Resources###
 
-    [Four Semesters of CS in 6 Hours](https://btholt.github.io/four-semesters-of-cs/)
+##Links##
+
+[Four Semesters of CS in 6 Hours](https://btholt.github.io/four-semesters-of-cs/)
 
 [Vocabulary](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Vocabulary)
 

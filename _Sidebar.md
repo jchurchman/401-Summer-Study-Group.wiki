@@ -14,7 +14,7 @@
 
   * [nodejs docs](https://nodejs.org/dist/latest-v8.x/docs/api/)
 
-  * [github book](https://git-scm.com/documentation)
+  * [github docs](https://git-scm.com/documentation)
 
   * [express docs](https://expressjs.com/en/4x/api.html)
 

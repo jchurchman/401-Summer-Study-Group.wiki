@@ -18,7 +18,9 @@
 
   * [express docs](https://expressjs.com/en/4x/api.html)
 
-  * [mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+  * [js docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+
+  * [mocha docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
 
   ### Job Hunting ###
   

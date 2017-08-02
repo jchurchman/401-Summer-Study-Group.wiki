@@ -6,9 +6,7 @@ Welcome to the 401-Summer-Study-Group wiki!
 
 [08-02-17](https://github.com/jchurchman/401-Summer-Study-Group/tree/master/mtg%202)
 
-**Suggest discussion topics**
-
-[Here](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Suggested-Discussion-Topics)
+**[Suggest discussion topics](https://github.com/jchurchman/401-Summer-Study-Group/wiki/Suggested-Discussion-Topics)**
 
 **Meeting schedule**
 

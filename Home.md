@@ -1,6 +1,7 @@
 Welcome to the 401-Summer-Study-Group wiki!
 
 [07-27-17](https://github.com/jchurchman/401-Summer-Study-Group/tree/master/mtg1)
+
 [08-02-17](https://github.com/jchurchman/401-Summer-Study-Group/tree/master/mtg%202)
 
 **Meeting schedule**
